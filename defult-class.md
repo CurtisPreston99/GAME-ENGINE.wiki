@@ -1,9 +1,7 @@
 
 this is the set up of your main class in this GE
 
-`
-
-public class mainWindow extends window{
+`public class mainWindow extends window{
 	public static void main(String[] args) {
 		window.main("engine.helper.mainWindow",args); // run the class
 	}
@@ -37,6 +35,4 @@ public class mainWindow extends window{
 	public void mouseClick() {
 		//this method is called when a mouse button press happens
 	}
-}
-
-`
+}`
