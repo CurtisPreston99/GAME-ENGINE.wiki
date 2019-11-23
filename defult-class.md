@@ -38,4 +38,5 @@ public class mainWindow extends window{
 		//this method is called when a mouse button press happens
 	}
 }
+
 `
