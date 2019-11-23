@@ -29,4 +29,4 @@ this is the set up of your main class in this GE
 	public void mouseClick() {
 		//this method is called when a mouse button press happens
 	}
-}```
+} ```
