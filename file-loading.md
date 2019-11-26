@@ -49,7 +49,7 @@ this will save the text to a file called fname in the data folder
 ```
 Loader.save(JSONObject jsonobj,String fname)
 ```
-this jsut saves the object as plaintext in the data folder
+this just saves the object as plaintext in the data folder
 
 ## saving xml
 ```
