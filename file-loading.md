@@ -37,5 +37,22 @@ this returns a PImage
 [PImage reference](https://processing.org/reference/PImage.html)
 
 # saving files
-//todo
 
+the saving fucking is using function overloading
+## saving plaintext
+```
+Loader.save(String text,String fname)
+```
+this will save the text to a file called fname in the data folder
+
+## saving JSON objects
+```
+Loader.save(JSONObject jsonobj,String fname)
+```
+this jsut saves the object as plaintext in the data folder
+
+## saving xml
+```
+Loader.save(XML xml,String fname)
+```
+saves xml as plain text in data folder
