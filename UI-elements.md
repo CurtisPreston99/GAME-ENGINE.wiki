@@ -95,5 +95,19 @@ public class togglex extends toggle {
 	}
 
 }
-
 ```
+
+### textarea 
+a text area is a simple way to get text from the user 
+
+#### initializing 
+```
+t=new textbox(x, y, width, height, scene, window,name)
+```
+
+#### getting value
+```
+t.getVal()
+```
+this returns a string of what the text contains.
+#### adding a hook
