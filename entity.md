@@ -15,9 +15,6 @@ package game;
 
 import engine.scene;
 import engine.window;
-import engine.entity.entity;
-import engine.sprite.sprite;
-import engine.sprite.spriteGroup;
 import processing.core.PGraphics;
 
 public class player extends entity {
