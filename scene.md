@@ -30,11 +30,13 @@ public class CustomScene extends scene {
 
     public CustomScene(window Parrent, String id) {
         super(Parrent, id);
+        //you can add entitys to the scene here rather than in the parent class
+
     }
 
-    @Override //this function gets called every frame the scene is selected this allows for pre draw setup 
+    @Override //this function gets called every frame the scene is selected this allows for the pre-draw setup 
     public void tick() {
-
+      //you can also check entity states in here as well 
     }
 
 }
