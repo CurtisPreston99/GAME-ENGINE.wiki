@@ -25,6 +25,8 @@ selectScene("home");
 ```
 
 ### custom scene class
+this is the preferred way of making scenes makes creating the scene's  
+
 ```Java
 public class CustomScene extends scene {
 
